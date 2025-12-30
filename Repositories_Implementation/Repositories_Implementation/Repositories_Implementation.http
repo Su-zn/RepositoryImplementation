@@ -1,0 +1,6 @@
+@Repositories_Implementation_HostAddress = http://localhost:5043
+
+GET {{Repositories_Implementation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
